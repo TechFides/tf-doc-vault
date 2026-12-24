@@ -25,7 +25,7 @@
   },
   "dependencies": {
     "@techfides/tf-doc-vault": "__VITEPRESS_COMMON_DEP__",
-    "@vercel/functions": "^3.7.7"
+    "@vercel/functions": "^4.0.0"
   },
   "devDependencies": {
     "@types/node": "25.9.12",
