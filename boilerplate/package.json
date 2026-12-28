@@ -33,7 +33,7 @@
     "@typescript-eslint/parser": "8.77.0",
     "eslint": "10.17.0",
     "eslint-config-prettier": "10.2.0",
-    "mermaid": "11.17.2",
+    "mermaid": "13.0.0",
     "prettier": "3.10.3",
     "tsx": "4.23.16",
     "typescript": "6.0.3",
