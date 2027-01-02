@@ -133,7 +133,7 @@
     "@types/node": "25.9.13",
     "@typescript-eslint/eslint-plugin": "8.77.0",
     "@typescript-eslint/parser": "8.77.0",
-    "@vercel/functions": "3.13.0",
+    "@vercel/functions": "4.0.9",
     "@vitest/coverage-v8": "4.1.12",
     "changelogen": "0.6.2",
     "eslint": "10.17.0",

@@ -52,8 +52,8 @@ importers:
         specifier: 8.77.0
         version: 8.77.0(eslint@10.17.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3)
       '@vercel/functions':
-        specifier: 3.13.0
-        version: 3.13.0
+        specifier: 4.0.9
+        version: 4.0.9
       '@vitest/coverage-v8':
         specifier: 4.1.12
         version: 4.1.12(vitest@4.1.12)
@@ -1568,16 +1568,16 @@ packages:
   '@upsetjs/venn.js@2.0.0':
     resolution: {integrity: sha512-WbBhLrooyePuQ1VZxrJjtLvTc4NVfpOyKx0sKqioq9bX1C1m7Jgykkn8gLrtwumBioXIqam8DLxp88Adbue6Hw==}
 
-  '@vercel/cli-config@0.5.0':
-    resolution: {integrity: sha512-ERn+yBAmw/SpMRZnA1CAIUxG2RfA+KbQqLtN41AltXxZSyTDVHfXoZprmXrCVIEQmYdWOQ7grmfyESTAS+K7yA==}
+  '@vercel/cli-config@0.6.5':
+    resolution: {integrity: sha512-GS0Mln18EqcFyjwAJwIG7CE82KdPciv14o8Pp0n0PABBJUEpOrYhA7epVo2i6nIYM5kTnNmxga6gVQgNiXrUGQ==}
 
-  '@vercel/cli-exec@1.1.0':
-    resolution: {integrity: sha512-g7i9LUiBddzrXTi26DzMMbqcFGsKT++2f4ju+JjCVdpMFzVQz/K2eoossmvq0Ca7KryE4hpHcSAE2vY8fWct5Q==}
-    engines: {node: '>= 18'}
+  '@vercel/cli-exec@2.0.4':
+    resolution: {integrity: sha512-Fxduw9HQo3egHqXGwLKhHLFJDFpAyAqaCRVMo8X5iCqgeMvX6YUYVhXz9pelvGlnFi/izO0x8Bh8NyvBt3/qDw==}
+    engines: {node: '>= 22'}
 
-  '@vercel/functions@3.13.0':
-    resolution: {integrity: sha512-Hp0vWFhFGyOPQxtbXFeFIaE1YfY3VBgUD8M5rANGlNF6+E1JuED3nzir56mSWccyTbI8xXOSkp78WTHd3Ds3gg==}
-    engines: {node: '>= 20'}
+  '@vercel/functions@4.0.9':
+    resolution: {integrity: sha512-aZLsMzQkDYRDUT7Q0PEDWn0rU4V3mE4QjgwpsJjiqKHsv36KBl1IeUYzjFZ1N4XYS6lhVOTLnSFb92MgqDNeEg==}
+    engines: {node: '>= 22'}
     peerDependencies:
       '@aws-sdk/credential-provider-web-identity': '*'
       ws: '>=8'
@@ -1587,9 +1587,9 @@ packages:
       ws:
         optional: true
 
-  '@vercel/oidc@5.1.0':
-    resolution: {integrity: sha512-u7jSyOM33gBbBtkEqJ5zt3Nwgzb9g1tupcHiWCYO4D9UugJKS/H6y2xnZoeWJAS5kWMXy6cwOJlfi0bvTgwLtA==}
-    engines: {node: '>= 20'}
+  '@vercel/oidc@6.0.9':
+    resolution: {integrity: sha512-WbU6r7cwL5ZV75lRgZnUzNyF3tsFdBdWQ6+Hr/AMwEzElwEurwSJxEGPsxj4ANWsl+Qj8ag2f5Fhs65onN9NVw==}
+    engines: {node: '>= 22'}
 
   '@vitejs/plugin-vue@5.2.4':
     resolution: {integrity: sha512-7Yx/SXSOcQq5HiiV3orevHUFn+pmMB4cgbEkDYgnkUWb0WfeQ/wa2yFv6D5ICiCQOVpjA7vYDXrC7AGO8yjDHA==}
@@ -4783,23 +4783,23 @@ snapshots:
       d3-selection: 3.0.1
       d3-transition: 3.0.2(d3-selection@3.0.1)
 
-  '@vercel/cli-config@0.5.0':
+  '@vercel/cli-config@0.6.5':
     dependencies:
       xdg-app-paths: 5.1.0
       zod: 4.6.7
 
-  '@vercel/cli-exec@1.1.0':
+  '@vercel/cli-exec@2.0.4':
     dependencies:
       execa: 5.1.1
 
-  '@vercel/functions@3.13.0':
+  '@vercel/functions@4.0.9':
     dependencies:
-      '@vercel/oidc': 5.1.0
+      '@vercel/oidc': 6.0.9
 
-  '@vercel/oidc@5.1.0':
+  '@vercel/oidc@6.0.9':
     dependencies:
-      '@vercel/cli-config': 0.5.0
-      '@vercel/cli-exec': 1.1.0
+      '@vercel/cli-config': 0.6.5
+      '@vercel/cli-exec': 2.0.4
 
   '@vitejs/plugin-vue@5.2.4(vite@5.4.21(@types/node@25.9.13)(lightningcss@1.33.0))(vue@3.5.48(typescript@6.0.3))':
     dependencies:
